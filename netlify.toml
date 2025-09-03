@@ -1,0 +1,8 @@
+[build]
+  publish = "."
+  command = ""
+
+[dev]
+  command = "node backend/server.js"
+  port = 5000
+  targetPort = 5000

@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viral Content Creators - Make Your Content Go Viral on Indian Social Media</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #4f46e5;
+            --secondary-color: #10b981;
+            --accent-color: #ef4444;
+            --bg-color: #f9f9f9;
+            --text-color: #1a202c;
+            --light-text: #718096;
+            --white: #ffffff;
+            --shadow: rgba(0, 0, 0, 0.1);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px var(--shadow);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .cta-button {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: #3730a3;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: var(--white);
+            padding: 8rem 2rem 4rem;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero .cta-button {
+            font-size: 1.1rem;
+            padding: 1rem 2rem;
+        }
+
+        .features {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .features h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: var(--text-color);
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-card {
+            background-color: var(--white);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px var(--shadow);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+
+        .feature-card p {
+            color: var(--light-text);
+        }
+
+        .ai-section {
+            background-color: var(--white);
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .ai-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: var(--text-color);
+        }
+
+        .ai-section p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            color: var(--light-text);
+        }
+
+        .ai-features {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .ai-feature {
+            background-color: var(--bg-color);
+            padding: 1.5rem;
+            border-radius: 10px;
+            width: 250px;
+        }
+
+        .ai-feature h4 {
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+            color: var(--white);
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .cta-section p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        footer {
+            background-color: var(--text-color);
+            color: var(--white);
+            padding: 2rem;
+            text-align: center;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .ai-features {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Viral Content Creators</div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#ai">AI Assistance</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#cta" class="cta-button">Get Started</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Make Your Content Go Viral on Indian Social Media</h1>
+        <p>We help content creators optimize their content for maximum virality on platforms like Instagram, TikTok, YouTube, and more. From crafting perfect titles and descriptions to generating hashtags and thumbnails, we've got you covered.</p>
+        <a href="#features" class="cta-button">Explore Our Services</a>
+    </section>
+
+    <section id="features" class="features">
+        <h2>Our Services</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>Perfect Titles</h3>
+                <p>Craft engaging titles that capture attention and drive clicks across all Indian social media platforms.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Compelling Descriptions</h3>
+                <p>Write SEO-optimized descriptions that tell your story and encourage shares and engagement.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Trending Hashtags</h3>
+                <p>Generate relevant hashtags that boost visibility and reach your target audience in India.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Eye-Catching Thumbnails</h3>
+                <p>Create visually appealing thumbnails that stand out in crowded feeds and increase click-through rates.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Full SEO Optimization</h3>
+                <p>Optimize your content for search engines to improve discoverability and long-term organic growth.</p>
+            </div>
+            <div class="feature-card">
+                <h3>AI-Powered Assistance</h3>
+                <p>Leverage our advanced AI to automate content creation and save valuable time.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="ai" class="ai-section">
+        <h2>AI Assistance to Save Your Time</h2>
+        <p>Our intelligent AI analyzes trends, audience preferences, and platform algorithms to help you create content that resonates with Indian audiences. From idea generation to final optimization, our AI works tirelessly to maximize your content's potential.</p>
+        <div class="ai-features">
+            <div class="ai-feature">
+                <h4>Idea Generation</h4>
+                <p>Get creative content ideas tailored to current trends in India.</p>
+            </div>
+            <div class="ai-feature">
+                <h4>Automated Optimization</h4>
+                <p>Let AI handle the tedious tasks of SEO and hashtag generation.</p>
+            </div>
+            <div class="ai-feature">
+                <h4>Performance Prediction</h4>
+                <p>Predict how your content will perform before publishing.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="cta" class="cta-section">
+        <h2>Ready to Go Viral?</h2>
+        <p>Join thousands of content creators who have boosted their reach and engagement with our services.</p>
+        <a href="#" class="cta-button">Start Creating Viral Content</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Viral Content Creators. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Add scroll effect to header
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.backgroundColor = 'rgba(255, 255, 255, 0.95)';
+            } else {
+                header.style.backgroundColor = 'var(--white)';
+            }
+        });
+    </script>
+</body>
+</html>
